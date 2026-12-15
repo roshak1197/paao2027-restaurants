@@ -1,0 +1,67 @@
+# Panel de edición: /admin
+# Solo pueden entrar personas con acceso de escritura al repositorio de GitHub.
+backend:
+  name: github
+  repo: roshak1197/paao2027-restaurants
+  branch: main
+
+locale: es
+site_url: https://paao2027-restaurants.netlify.app
+display_url: https://paao2027-restaurants.netlify.app
+logo_url: /img/ui/logo-paao2027.png
+media_folder: img/restaurantes
+public_folder: /img/restaurantes
+
+collections:
+  - name: guia
+    label: Guía gastronómica
+    files:
+      - name: restaurantes
+        label: Restaurantes y categorías
+        file: data/restaurantes.json
+        format: json
+        fields:
+          - name: restaurantes
+            label: Restaurantes
+            label_singular: Restaurante
+            widget: list
+            summary: "{{fields.nombre}}"
+            fields:
+              - { name: nombre, label: Nombre, widget: string }
+              - name: tipo
+                label: Tipo de cocina
+                widget: object
+                fields:
+                  - { name: es, label: Español, widget: string }
+                  - { name: en, label: Inglés, widget: string }
+              - name: categoria
+                label: Categoría
+                widget: select
+                options:
+                  - { label: "01 · La experiencia peruana", value: peruana }
+                  - { label: "02 · Lima contemporánea", value: contemporanea }
+                  - { label: "03 · Lima cotidiana y más", value: cotidiana }
+              - { name: direccion, label: Dirección, widget: string }
+              - { name: telefono, label: Teléfono, widget: string, required: false }
+              - { name: web, label: Página web, widget: string, required: false, hint: "https://..." }
+              - { name: reservas, label: Link o correo de reservas, widget: string, required: false }
+              - name: fotos
+                label: Fotos
+                widget: list
+                field: { name: foto, label: Foto, widget: image }
+          - name: categorias
+            label: Categorías
+            widget: list
+            summary: "{{fields.numero}} · {{fields.nombre.es}}"
+            fields:
+              - { name: id, label: "ID (no cambiar)", widget: string }
+              - { name: numero, label: Número, widget: string }
+              - name: nombre
+                label: Nombre
+                widget: object
+                fields: [{ name: es, label: Español, widget: string }, { name: en, label: Inglés, widget: string }]
+              - name: descripcion
+                label: Descripción
+                widget: object
+                fields: [{ name: es, label: Español, widget: string }, { name: en, label: Inglés, widget: string }]
+              - { name: imagen, label: Imagen, widget: image }

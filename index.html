@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lima, un sabor por descubrir · Guía gastronómica PAAO 2027</title>
+  <meta name="description" content="Guía gastronómica de Lima para los asistentes de PAAO 2027: restaurantes recomendados, reservas y ubicación.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#011526">
+  <link rel="icon" type="image/png" href="/img/ui/favicon.png">
+  <link rel="preload" href="/data/restaurantes.json" as="fetch" crossorigin>
+  <link rel="preload" href="/img/ui/hero-plato.jpg" as="image">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <nav class="topbar wrap">
+    <div class="logos">
+      <img src="/img/ui/logo-spo.jpg" alt="Sociedad Peruana de Oftalmología" height="40">
+      <span class="logos__sep" aria-hidden="true"></span>
+      <img class="logo-event" src="/img/ui/logo-paao2027-blanco.png" alt="PAAO 2027 · Lima, Perú · 17 al 20 de marzo" width="237" height="60">
+    </div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es">ES</button>
+      <span aria-hidden="true">|</span>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </nav>
+
+  <div class="hero__content wrap">
+    <h1 class="hero__title">
+      <span class="hero__city">Lima,</span>
+      <em class="hero__tag" data-i18n="hero.tag">Un sabor por descubrir</em>
+    </h1>
+    <p class="hero__lead" data-i18n="hero.lead">Descubre los sabores, lugares y experiencias culinarias que hacen de Lima una ciudad inolvidable.</p>
+    <span class="rule" aria-hidden="true"></span>
+    <a class="btn btn--red" href="#guia"><span data-i18n="hero.cta">Explorar la guía</span> <span aria-hidden="true">→</span></a>
+  </div>
+
+  <div class="badge">
+    <div class="badge__ring"><span data-i18n="badge.top">Premios</span><strong>Somos<br>2026</strong></div>
+    <p data-i18n="badge.note">Una selección de restaurantes premiados</p>
+  </div>
+</header>
+
+<section class="band" aria-labelledby="descubre">
+  <div class="band__photo" role="img" aria-label="Costa Verde, Miraflores"></div>
+  <div class="band__cream">
+    <h2 id="descubre" data-i18n="band.title">Descubre Lima</h2>
+    <p data-i18n="band.text">Una ciudad donde la tradición, la creatividad y la cultura se encuentran en la mesa.</p>
+    <span class="rule" aria-hidden="true"></span>
+  </div>
+  <div class="band__navy">
+    <svg class="trophy" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 8h28v14c0 9-6 16-14 16s-14-7-14-16V8Zm0 5H8c0 9 4 14 11 15M46 13h10c0 9-4 14-11 15M32 38v10m-10 8h20m-16 0 2-8h8l2 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+    <div>
+      <h3 data-i18n="band.awardTitle">Una selección de restaurantes premiados</h3>
+      <p data-i18n="band.awardText">Conoce los establecimientos distinguidos en los Premios Somos 2026.</p>
+    </div>
+  </div>
+</section>
+
+<main id="guia" class="guide">
+  <div class="wrap">
+    <h2 class="eyebrow-title"><span data-i18n="guide.title">Explora la guía gastronómica</span></h2>
+
+    <div class="cats" id="cats" role="tablist" aria-label="Categorías" aria-busy="true"><div class="cat cat--skeleton" aria-hidden="true"><span class="cat__img sk"></span><span class="cat__txt"><span class="sk sk-line sk-line--lg"></span><span class="sk sk-line"></span></span></div><div class="cat cat--skeleton" aria-hidden="true"><span class="cat__img sk"></span><span class="cat__txt"><span class="sk sk-line sk-line--lg"></span><span class="sk sk-line"></span></span></div><div class="cat cat--skeleton" aria-hidden="true"><span class="cat__img sk"></span><span class="cat__txt"><span class="sk sk-line sk-line--lg"></span><span class="sk sk-line"></span></span></div></div>
+
+    <div class="carousel" aria-roledescription="carrusel">
+      <div class="carousel__head">
+        <div class="chips" id="chips"></div>
+        <div class="carousel__nav">
+          <span class="counter" id="counter" aria-live="polite"></span>
+          <button type="button" class="arrow" id="prev" aria-label="Anterior">←</button>
+          <button type="button" class="arrow" id="next" aria-label="Siguiente">→</button>
+        </div>
+      </div>
+      <div class="track" id="track" tabindex="0" aria-busy="true"><div class="card card--skeleton" aria-hidden="true"><div class="card__media sk"></div><div class="card__body"><span class="sk sk-line sk-line--lg"></span><span class="sk sk-line"></span><span class="sk sk-line sk-line--sm"></span><div class="card__actions"><span class="sk sk-btn"></span><span class="sk sk-btn"></span></div></div></div><div class="card card--skeleton" aria-hidden="true"><div class="card__media sk"></div><div class="card__body"><span class="sk sk-line sk-line--lg"></span><span class="sk sk-line"></span><span class="sk sk-line sk-line--sm"></span><div class="card__actions"><span class="sk sk-btn"></span><span class="sk sk-btn"></span></div></div></div><div class="card card--skeleton" aria-hidden="true"><div class="card__media sk"></div><div class="card__body"><span class="sk sk-line sk-line--lg"></span><span class="sk sk-line"></span><span class="sk sk-line sk-line--sm"></span><div class="card__actions"><span class="sk sk-btn"></span><span class="sk sk-btn"></span></div></div></div></div>
+      <noscript><p class="empty">Activa JavaScript para ver la guía de restaurantes.</p></noscript>
+      <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+    </div>
+  </div>
+</main>
+
+<section class="more">
+  <div class="more__bg" aria-hidden="true"></div>
+  <div class="wrap more__content">
+    <h2 data-i18n="more.title">Más que una comida</h2>
+    <p data-i18n="more.text">Vive experiencias culinarias únicas y aprovecha al máximo tu visita a Lima.</p>
+    <a class="btn btn--ghost" href="#guia"><span data-i18n="more.cta">Ver restaurantes</span> <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="logos">
+      <img src="/img/ui/logo-spo.jpg" alt="Sociedad Peruana de Oftalmología" height="36">
+      <span class="logos__sep" aria-hidden="true"></span>
+      <img class="logo-event" src="/img/ui/logo-paao2027-blanco.png" alt="PAAO 2027 · Lima, Perú" width="198" height="50">
+    </div>
+    <div class="footer__meta">
+      <p class="footer__event">PAAO 2027 · Lima, Perú</p>
+      <p data-i18n="footer.dates">17 al 20 de marzo de 2027 · Centro de Convenciones de Lima</p>
+    </div>
+    <nav class="footer__links" aria-label="Legal">
+      <a href="/privacidad.html" data-i18n="footer.privacy">Política de privacidad</a>
+      <button type="button" data-open-cookies data-i18n="footer.cookies">Gestionar cookies</button>
+    </nav>
+  </div>
+</footer>
+
+<script src="/js/consent.js" defer></script>
+<script src="/js/app.js" defer></script>
+</body>
+</html>
