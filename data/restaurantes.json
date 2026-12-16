@@ -3,105 +3,239 @@
     {
       "id": "peruana",
       "numero": "01",
-      "nombre": { "es": "La experiencia peruana", "en": "The Peruvian experience" },
-      "descripcion": { "es": "La esencia de la gastronomía peruana.", "en": "Discover the essence of Peruvian gastronomy." },
+      "nombre": {
+        "es": "La experiencia peruana",
+        "en": "The Peruvian experience"
+      },
+      "descripcion": {
+        "es": "La esencia de la gastronomía peruana.",
+        "en": "Discover the essence of Peruvian gastronomy."
+      },
       "imagen": "/img/ui/cat-peruana.jpg"
     },
     {
       "id": "contemporanea",
       "numero": "02",
-      "nombre": { "es": "Lima contemporánea", "en": "Contemporary Lima" },
-      "descripcion": { "es": "Donde la tradición se encuentra con la innovación.", "en": "Where tradition meets innovation." },
+      "nombre": {
+        "es": "Lima contemporánea",
+        "en": "Contemporary Lima"
+      },
+      "descripcion": {
+        "es": "Donde la tradición se encuentra con la innovación.",
+        "en": "Where tradition meets innovation."
+      },
       "imagen": "/img/ui/cat-contemporanea.jpg"
     },
     {
       "id": "cotidiana",
       "numero": "03",
-      "nombre": { "es": "Lima cotidiana y más", "en": "Lima, everyday & beyond" },
-      "descripcion": { "es": "Los sabores de la Lima de todos los días.", "en": "Discover the flavors of everyday Lima." },
+      "nombre": {
+        "es": "Lima cotidiana y más",
+        "en": "Lima, everyday & beyond"
+      },
+      "descripcion": {
+        "es": "Los sabores de la Lima de todos los días.",
+        "en": "Discover the flavors of everyday Lima."
+      },
       "imagen": "/img/ui/cat-cotidiana.jpg"
     }
   ],
   "restaurantes": [
     {
       "nombre": "Rafael",
-      "tipo": { "es": "Cocina de autor", "en": "Signature cuisine" },
+      "tipo": {
+        "es": "Cocina de autor",
+        "en": "Signature cuisine"
+      },
       "categoria": "contemporanea",
       "direccion": "Ca. San Martín 300, Miraflores",
       "web": "https://www.rafaelosterling.pe",
       "reservas": "https://rafaelrestaurante.mesa247.pe/reservas/rafael",
       "telefono": "+51 966 409 797",
-      "fotos": ["/img/restaurantes/rafael.jpg"]
+      "fotos": [
+        "/img/restaurantes/rafael.jpg"
+      ]
     },
     {
       "nombre": "La Mar",
-      "tipo": { "es": "Cebichería", "en": "Cevichería" },
+      "tipo": {
+        "es": "Cebichería",
+        "en": "Cevichería"
+      },
       "categoria": "peruana",
       "direccion": "Av. Mariscal La Mar 770, Miraflores",
       "web": "https://www.lamarcebicheria.com/",
       "reservas": "",
       "telefono": "+51 1 4213365",
-      "fotos": ["/img/restaurantes/la-mar.jpg"]
+      "fotos": [
+        "/img/restaurantes/la-mar.jpg"
+      ]
     },
     {
       "nombre": "Astrid & Gastón",
-      "tipo": { "es": "Cocina peruana", "en": "Peruvian cuisine" },
+      "tipo": {
+        "es": "Cocina peruana",
+        "en": "Peruvian cuisine"
+      },
       "categoria": "peruana",
       "direccion": "Av. Paz Soldán 290, San Isidro",
       "web": "https://www.astridygaston.com",
       "reservas": "https://astridygaston.mesa247.pe/reservas/astrid_gaston",
       "telefono": "+51 1 4422777",
-      "fotos": ["/img/restaurantes/astrid-gaston.jpg"]
+      "fotos": [
+        "/img/restaurantes/astrid-gaston.jpg"
+      ]
     },
     {
       "nombre": "Maido",
-      "tipo": { "es": "Cocina nikkei", "en": "Nikkei cuisine" },
+      "tipo": {
+        "es": "Cocina nikkei",
+        "en": "Nikkei cuisine"
+      },
       "categoria": "contemporanea",
       "direccion": "Ca. San Martín 399, Miraflores",
       "web": "",
       "reservas": "",
       "telefono": "+51 1 3135100",
-      "fotos": ["/img/restaurantes/maido.jpg"]
+      "fotos": [
+        "/img/restaurantes/maido.jpg"
+      ]
     },
     {
       "nombre": "Panchita",
-      "tipo": { "es": "Comida criolla", "en": "Creole cuisine" },
+      "tipo": {
+        "es": "Comida criolla",
+        "en": "Creole cuisine"
+      },
       "categoria": "cotidiana",
       "direccion": "Calle 2 de Mayo 298, Miraflores",
       "web": "https://panchita.pe/locales/",
       "reservas": "",
       "telefono": "+51 994 150 263",
-      "fotos": ["/img/restaurantes/panchita.jpg"]
+      "fotos": [
+        "/img/restaurantes/panchita.jpg"
+      ]
     },
     {
       "nombre": "Amor Amar",
-      "tipo": { "es": "Cocina marina y mediterránea", "en": "Seafood & Mediterranean" },
+      "tipo": {
+        "es": "Cocina marina y mediterránea",
+        "en": "Seafood & Mediterranean"
+      },
       "categoria": "contemporanea",
       "direccion": "Av. Felipe Pardo y Aliaga 672, San Isidro",
       "web": "https://www.amoramar.pe",
       "reservas": "https://amoramar.meitre.com",
       "telefono": "+51 924 755 669",
-      "fotos": ["/img/restaurantes/amor-amar-1.jpg", "/img/restaurantes/amor-amar-2.jpg"]
+      "fotos": [
+        "/img/restaurantes/amor-amar-1.jpg",
+        "/img/restaurantes/amor-amar-2.jpg"
+      ]
     },
     {
       "nombre": "Isolina Taberna Peruana",
-      "tipo": { "es": "Cocina tradicional", "en": "Traditional cuisine" },
+      "tipo": {
+        "es": "Cocina tradicional",
+        "en": "Traditional cuisine"
+      },
       "categoria": "cotidiana",
       "direccion": "Av. San Martín 101, Barranco",
       "web": "https://isolina.pe",
       "reservas": "https://isolina.pe/reservas/isolina",
       "telefono": "+51 943 833 031",
-      "fotos": ["/img/restaurantes/isolina.jpg"]
+      "fotos": [
+        "/img/restaurantes/isolina.jpg"
+      ]
     },
     {
       "nombre": "Osaka",
-      "tipo": { "es": "Cocina nikkei", "en": "Nikkei cuisine" },
+      "tipo": {
+        "es": "Cocina nikkei",
+        "en": "Nikkei cuisine"
+      },
       "categoria": "contemporanea",
       "direccion": "Av. Felipe Pardo y Aliaga 660, San Isidro",
       "web": "https://osakanikkei.com",
       "reservas": "reservassanisidro@osaka.com.pe",
       "telefono": "+51 958 798 721",
-      "fotos": ["/img/restaurantes/osaka.jpg"]
+      "fotos": [
+        "/img/restaurantes/osaka.jpg"
+      ]
+    },
+    {
+      "nombre": "Mérito",
+      "tipo": {
+        "es": "Cocina contemporánea",
+        "en": "Contemporary cuisine"
+      },
+      "categoria": "contemporanea",
+      "direccion": "Jr. 28 de Julio 206, Barranco",
+      "web": "https://www.merito.com.pe",
+      "reservas": "https://merito.mesa247.pe/reservas/merito#/merito",
+      "telefono": "+51 936 023 089",
+      "fotos": [
+        "/img/restaurantes/merito.jpg"
+      ]
+    },
+    {
+      "nombre": "Mayta",
+      "tipo": {
+        "es": "Cocina contemporánea",
+        "en": "Contemporary cuisine"
+      },
+      "categoria": "contemporanea",
+      "direccion": "Av. La Mar 1285, Miraflores",
+      "web": "https://maytalima.com.pe",
+      "reservas": "https://mayta.mesa247.pe/reservas/mayta",
+      "telefono": "+51 937 220 734",
+      "fotos": [
+        "/img/restaurantes/mayta.jpg"
+      ]
+    },
+    {
+      "nombre": "Kjolle",
+      "tipo": {
+        "es": "Cocina peruana contemporánea",
+        "en": "Contemporary Peruvian cuisine"
+      },
+      "categoria": "contemporanea",
+      "direccion": "Av. Pedro de Osma 301, Barranco",
+      "web": "https://kjolle.com",
+      "reservas": "https://kjolle.com/reservaciones",
+      "telefono": "+51 1 242 8575",
+      "fotos": [
+        "/img/restaurantes/kjolle.jpg"
+      ]
+    },
+    {
+      "nombre": "Carnaval",
+      "tipo": {
+        "es": "Bar",
+        "en": "Bar"
+      },
+      "categoria": "cotidiana",
+      "direccion": "Av. Felipe Pardo y Aliaga 662, San Isidro",
+      "web": "https://carnavalbar.com",
+      "reservas": "https://carnavalbar.com/reservas/",
+      "telefono": "+51 952 480 810",
+      "fotos": [
+        "/img/restaurantes/carnaval.jpg"
+      ]
+    },
+    {
+      "nombre": "Sastrería Martínez",
+      "tipo": {
+        "es": "Bar",
+        "en": "Bar"
+      },
+      "categoria": "cotidiana",
+      "direccion": "Av. Mariscal La Mar 1263, Miraflores",
+      "web": "https://www.sastreriamartinez.com",
+      "reservas": "https://sastreriamartinez.mesa247.pe/reservas/sastreria-martinez",
+      "telefono": "+51 923 098 735",
+      "fotos": [
+        "/img/restaurantes/sastreria-martinez.jpg"
+      ]
     }
   ]
 }
