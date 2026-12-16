@@ -1,1 +1,14 @@
+# Sistema
 .DS_Store
+Thumbs.db
+
+# Documento maestro (solo local, no se publica)
+MAESTRO.md
+
+# Herramientas locales
+.netlify/
+node_modules/
+.env
+.env.*
+.vscode/
+*.log
