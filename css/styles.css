@@ -237,3 +237,17 @@ a.card__row:hover { color: var(--gold-soft); }
 html[lang="en"] .legal [lang="es"] { display: none; }
 html[lang="en"] .legal [lang="en"] { display: block; }
 .track:has(> .empty) { display: block; }
+
+/* ---------- CABECERA EN MÓVIL ---------- */
+.topbar { gap: 16px; }
+.logos { min-width: 0; }
+.lang { flex: none; }
+@media (max-width: 480px) {
+  .topbar { padding-top: 18px; }
+  .logos { gap: 10px; flex: 1 1 auto; }
+  .logos img { flex: 0 1 auto; min-width: 0; object-fit: contain; object-position: left center; }
+  .logos img:first-child { height: 24px; }
+  .topbar .logo-event { height: 32px; }
+  .logos__sep { height: 26px; flex: none; }
+  .lang, .lang button { font-size: 14px; }
+}
